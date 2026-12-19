@@ -2,8 +2,8 @@
   "latest": {
     "ios": {
       "version": "1.0.76",
-      "buildNumber": "77",
-      "minSupportedBuild": "60",
+      "buildNumber": "58",
+      "minSupportedBuild": "35",
       "releaseDate": "2026-10-17",
       "storeUrl": "https://apps.apple.com/us/app/nomadcore/id6751544385"
     },
