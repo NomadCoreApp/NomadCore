@@ -1,21 +1,43 @@
 {
   "latest": {
     "ios": {
-      "version": "1.0.76",
-      "buildNumber": "58",
+      "version": "1.0.77",
+      "buildNumber": "59",
       "minSupportedBuild": "35",
-      "releaseDate": "2026-10-17",
+      "releaseDate": "2026-12-29",
       "storeUrl": "https://apps.apple.com/us/app/nomadcore/id6751544385"
     },
     "android": {
-      "version": "1.0.76",
-      "versionCode": "78",
+      "version": "1.0.77",
+      "versionCode": "79",
       "minSupportedBuild": "60",
-      "releaseDate": "2026-10-17",
+      "releaseDate": "2026-12-29",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nomadcoreapp.nomadcore"
     }
   },
   "releases": [
+    {
+      "version": "1.0.77",
+      "buildNumber": "79",
+      "date": "2026-12-29",
+      "critical": false,
+      "highlights": [
+        "Opens faster on older Android phones, which could show a blank screen at launch",
+        "New Power Calculator: find the generator or solar setup your home needs, offline",
+        "Sync no longer overwrites changes you made on this phone"
+      ],
+      "categories": {
+        "features": [
+          "Power Calculator (Knowledge): sizes a fuel or solar generator for the appliances you pick, with fuel and refills"
+        ],
+        "fixes": [
+          "Search no longer holds up the first screen at launch",
+          "Sync Now and sign-in ask when both this phone and your backup have changed",
+          "Updating the app no longer signs you out",
+          "PackMind: custom categories work on iPhone and iPad, expiration dates show the right day, and used-up items stay at 0"
+        ]
+      }
+    },
     {
       "version": "1.0.76",
       "buildNumber": "77",
